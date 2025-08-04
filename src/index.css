@@ -1,0 +1,280 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0A2342;
+  color: #FFFFFF;
+}
+
+.section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.header {
+  background-color: #0A2342;
+  padding: 15px 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1c3d6e;
+}
+
+.header-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #4A90E2;
+}
+
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-section h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+  max-width: 800px;
+  line-height: 1.2;
+}
+
+.hero-section p {
+  font-size: 1.25rem;
+  max-width: 600px;
+  margin-bottom: 30px;
+  color: #b0c4de;
+}
+
+.cta-button {
+  background-color: #4A90E2;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cta-button:hover {
+  background-color: #357ABD;
+  transform: scale(1.05);
+}
+
+.brands-section {
+  background-color: #081c33;
+  padding-top: 40px;
+}
+
+.brands-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.brand-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.brand-logos img {
+  height: 60px;
+  max-width: 150px;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.brand-logos img:hover {
+  opacity: 1;
+}
+
+.accessories-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+.accessories-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.accessory-item {
+  background-color: #081C33;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.accessory-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.accessory-icon {
+  color: #4A90E2;
+  margin-bottom: 20px;
+}
+
+.accessory-item h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.accessory-item p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #b0c4de;
+}
+
+.about-section {
+  background-color: #0A2342;
+}
+
+.about-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #b0c4de;
+}
+
+.store-section {
+    background-color: #0A2342;
+}
+
+.store-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.store-info {
+    flex: 1;
+    max-width: 500px;
+    text-align: left;
+}
+
+.store-info h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.store-info p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #b0c4de;
+}
+
+.store-image {
+    flex: 1;
+    max-width: 500px;
+}
+
+.store-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.contact-section {
+  background-color: #081C33;
+  padding-bottom: 80px;
+}
+
+.contact-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.contact-details {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1rem;
+  line-height: 2;
+}
+
+.contact-details li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.contact-icon {
+  color: #4A90E2;
+}
+
+.map-container {
+  width: 100%;
+  max-width: 500px;
+  height: 350px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 3px solid #4A90E2;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
